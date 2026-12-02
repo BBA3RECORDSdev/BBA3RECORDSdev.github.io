@@ -211,13 +211,23 @@
   <h3>Borrar tus datos del online</h3>
   <p><span class="ui">AJUSTES &rsaquo; BORRAR PROGRESO</span> borra tu cuenta anonima en Unity y, con ella, lo que esta asociado a esa cuenta: tu perfil publico, tus puntos de rango, tu lista de amigos y tus bloqueos. Tambien puedes escribir al correo del final diciendo tu apodo (apartado 11).</p>
 
+  <h2 id="avisos"><span class="num">13</span>Avisos al movil</h2>
+  <p>El juego puede mandarte <strong>avisos al movil aunque lo tengas cerrado</strong>. Los de la racha y el del torneo del mes los programa tu propio telefono y no salen de el. Ademas, si vas entre los 3 primeros de una clasificacion (puntos o metros de la semana, o el torneo del mes) y alguien te adelanta, te llega un aviso para que lo sepas.</p>
+  <ul>
+    <li><strong>Que se guarda:</strong> para poder mandarte ese aviso, tu movil pide a <strong>Firebase Cloud Messaging</strong> (de Google) una <em>direccion de avisos</em>, un identificador del dispositivo que solo sirve para hacerle llegar avisos. El juego la guarda en Unity Cloud Save junto a tu identificador anonimo de jugador y el idioma del juego, y la envia a Google solo cuando hay un aviso que mandar (en el iPhone, Google lo pasa por el servicio de avisos de Apple).</li>
+    <li><strong>Solo para esto:</strong> Firebase se usa unicamente para los avisos. Sus estadisticas (Google Analytics) estan apagadas del todo, y la direccion de avisos no se usa para publicidad ni se comparte con nadie mas.</li>
+    <li><strong>Solo con permiso:</strong> el juego solo pide la direccion si tienes encendido <span class="ui">AJUSTES &rsaquo; AVISOS</span> y has dado permiso al telefono para mostrar notificaciones. A los menores de 13 años, y a quien aun no ha dicho su fecha, solo si un adulto ha encendido el juego online (apartado 12).</li>
+    <li><strong>Como quitarlo:</strong> apaga <span class="ui">AJUSTES &rsaquo; AVISOS</span> o quita el permiso de notificaciones en los ajustes del telefono; el servidor olvida tu direccion de avisos. <span class="ui">AJUSTES &rsaquo; BORRAR PROGRESO</span> la borra junto con tu cuenta anonima. Si desinstalas el juego, la direccion deja de valer y se borra en cuanto el servidor lo nota.</li>
+  </ul>
+  <p>Su tratamiento por parte de Google se rige por las <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">condiciones de privacidad de Firebase</a>.</p>
+
   <div class="contact">
     <h3>Contacto</h3>
     <p>Para cualquier cosa relacionada con esta politica o con tus datos:</p>
     <p><strong class="mail">borjaballeataalfonso@gmail.com</strong></p>
   </div>
 
-  <footer>Hellrun Noir &middot; com.hellrun.noir &middot; Ultima actualizacion: 12 de noviembre de 2026</footer>
+  <footer>Hellrun Noir &middot; com.hellrun.noir &middot; Ultima actualizacion: 2 de diciembre de 2026</footer>
 </article>
 
 <!-- ================================ ENGLISH =============================== -->
@@ -409,13 +419,23 @@
   <h3>Deleting your online data</h3>
   <p><span class="ui">SETTINGS &rsaquo; WIPE PROGRESS</span> deletes your anonymous Unity account and, with it, what is tied to that account: your public profile, your rank points, your friends list and your blocks. You can also write to the address at the end quoting your nickname (section 11).</p>
 
+  <h2 id="notifications"><span class="num">13</span>Phone notifications</h2>
+  <p>The game can send you <strong>notifications even when it is closed</strong>. The streak and monthly tournament reminders are scheduled by your own phone and never leave it. On top of that, if you are in the top 3 of a leaderboard (weekly points or metres, or the monthly tournament) and someone overtakes you, you get a notification so you know.</p>
+  <ul>
+    <li><strong>What is stored:</strong> to send you that notification, your phone asks Google's <strong>Firebase Cloud Messaging</strong> for a <em>notification address</em>, a device identifier that is only used to deliver notifications. The game stores it in Unity Cloud Save together with your anonymous player identifier and the game language, and sends it to Google only when there is a notification to deliver (on iPhone, Google passes it through Apple's notification service).</li>
+    <li><strong>Only for this:</strong> Firebase is used only for notifications. Its statistics (Google Analytics) are completely switched off, and the notification address is not used for advertising or shared with anyone else.</li>
+    <li><strong>Only with permission:</strong> the game only asks for the address if <span class="ui">SETTINGS &rsaquo; REMINDERS</span> is on and you have allowed your phone to show them. For under-13s, and anyone who has not given their date of birth yet, only if an adult has switched on online play (section 12).</li>
+    <li><strong>How to remove it:</strong> switch off <span class="ui">SETTINGS &rsaquo; REMINDERS</span> or remove the notification permission in your phone settings; the server forgets your notification address. <span class="ui">SETTINGS &rsaquo; WIPE PROGRESS</span> deletes it along with your anonymous account. If you uninstall the game, the address stops working and is deleted as soon as the server notices.</li>
+  </ul>
+  <p>Google's handling of it is governed by the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy terms</a>.</p>
+
   <div class="contact">
     <h3>Contact</h3>
     <p>For anything to do with this policy or your data:</p>
     <p><strong class="mail">borjaballeataalfonso@gmail.com</strong></p>
   </div>
 
-  <footer>Hellrun Noir &middot; com.hellrun.noir &middot; Last updated: 12 November 2026</footer>
+  <footer>Hellrun Noir &middot; com.hellrun.noir &middot; Last updated: 2 December 2026</footer>
 </article>
 
 </main>

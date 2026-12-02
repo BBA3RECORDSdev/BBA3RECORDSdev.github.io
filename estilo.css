@@ -374,3 +374,8 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: 0.88em; }
 .trailer:hover { border-color: var(--gold); }
 .trailer:hover .play { border-color: var(--gold); }
 .trailer:hover .play::after { border-left-color: var(--gold); }
+
+/* 02-12-2026: tarjeta del torneo de Navidad (diciembre) */
+.card.wide.navidad { border-color: #2fa84f; background: linear-gradient(135deg, rgba(47,168,79,0.14), rgba(200,30,40,0.10)), var(--panel); }
+.card.wide.navidad h3 { color: #7ee08f; }
+
