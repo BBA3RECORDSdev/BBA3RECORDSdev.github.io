@@ -141,7 +141,7 @@
   <p class="label"><span class="es">Qué hay dentro</span><span class="en">What's inside</span></p>
   <h2><span class="es">Para jugar mucho</span><span class="en">Built to keep you running</span></h2>
   <div class="grid">
-    <div class="card wide navidad">
+    <div class="card wide navidad" id="navidad" hidden>
       <h3><span class="es">Diciembre: torneo de Navidad</span><span class="en">December: Christmas tournament</span></h3>
       <p><span class="es">Este mes el torneo del mes se corre en un túnel de hielo con guirnaldas de luces, bastones de caramelo, cajas sorpresa, muñecos de nieve, árboles de Navidad y un trineo con renos que viene de frente. Los tres primeros se llevan el gorro de Navidad y el campeón, además, los zapatos de elfo con medias a rayas. Llega con la actualización de diciembre: actualiza el juego para correrlo.</span><span class="en">This month the monthly tournament is run in an ice tunnel with string lights, candy canes, jack-in-the-boxes, snowmen, Christmas trees and a reindeer sleigh coming straight at you. The top three win the Christmas hat, and the champion also gets elf shoes with striped stockings. It arrives with the December update: update the game to run it.</span></p>
     </div>
@@ -241,6 +241,12 @@
     apply(start);
     btns.es.addEventListener('click', function () { apply('es'); });
     btns.en.addEventListener('click', function () { apply('en'); });
+  })();
+  // 02-12-2026: la tarjeta del TORNEO DE NAVIDAD solo se ve del 1 de diciembre al 1 de enero (hora del
+  // dispositivo de quien mira); el 2 de enero a las 00:00 desaparece sola. Vale para todos los años.
+  (function () {
+    var d = new Date(), card = document.getElementById('navidad');
+    if (card && (d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() < 2))) card.hidden = false;
   })();
 </script>
 </body>
