@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargar Hellrun Noir</title>
+<meta name="description" content="Descarga Hellrun Noir gratis en Google Play o en el App Store.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#08080b">
+<meta property="og:title" content="Hellrun Noir: descárgalo gratis">
+<meta property="og:description" content="Gratis en Android y iPhone.">
+<meta property="og:image" content="https://bba3recordsdev.github.io/img/caratula.jpg">
+<link rel="icon" href="../img/icono.jpg">
+<link rel="stylesheet" href="../estilo.css">
+<script>
+(function () {
+  var PLAY = "https://play.google.com/store/apps/details?id=com.hellrun.noir&referrer=utm_source%3Dweb%26utm_medium%3Dboton";
+  var APPLE = "https://apps.apple.com/us/app/hellrun-noir/id6829120269";
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (/Android/i.test(ua)) location.replace(PLAY);
+  else if (ios) location.replace(APPLE);
+})();
+</script>
+<style>
+  .descarga { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; text-align: center; padding: 24px; }
+  .descarga img { width: 120px; height: 120px; border-radius: 24px; }
+  .descarga .btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+</style>
+</head>
+<body>
+<main class="descarga">
+  <img src="../img/icono.jpg" alt="Hellrun Noir">
+  <h1>HELLRUN <span style="color:#e0262b">NOIR</span></h1>
+  <p>Descárgalo gratis · Free download</p>
+  <div class="btns">
+    <a class="btn main" href="https://play.google.com/store/apps/details?id=com.hellrun.noir&amp;referrer=utm_source%3Dweb%26utm_medium%3Dboton">Google Play</a>
+    <a class="btn main" href="https://apps.apple.com/us/app/hellrun-noir/id6829120269">App Store</a>
+  </div>
+</main>
+</body>
+</html>
