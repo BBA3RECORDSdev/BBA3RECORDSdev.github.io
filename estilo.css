@@ -414,3 +414,6 @@ section.block h2 { font: italic 700 clamp(2rem, 5vw, 2.9rem)/1.05 var(--titulo);
 ul.nuevo { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
 ul.nuevo li { padding: 13px 0; border-bottom: 1px solid var(--rule); color: var(--soft); }
 @media (max-width: 760px) { ul.nuevo { grid-template-columns: minmax(0, 1fr); } .hero-art img { aspect-ratio: 4 / 5; } .doc-hero { height: 130px; } }
+.shots.todos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px 14px; overflow: visible; }
+.shots.todos figure { width: auto; }
+@media (max-width: 760px) { .shots.todos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
