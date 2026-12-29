@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hellrun Noir: juego de móvil de correr sin internet | BBA3RECORDS</title>
-<meta name="description" content="Hellrun Noir, el juego de móvil de BBA3RECORDS: un juego de correr sin fin (endless runner) gratis para Android y iPhone, sin internet y con duelos online 1 contra 1, 7 mundos y torneo del mes.">
+<meta name="description" content="Hellrun Noir, el juego de móvil de BBA3RECORDS: un juego de correr sin fin (endless runner) gratis para Android y iPhone, sin internet y con duelos online 1 contra 1, 9 mundos y torneo del mes.">
 <meta name="google-site-verification" content="RJa-HpV4dviTgqKKE8-YPXoAASHLoadqeyHEnCPbqNs">
 <link rel="canonical" href="https://bba3recordsdev.github.io/">
 <meta name="theme-color" content="#08080b">
@@ -12,16 +12,17 @@
 <meta property="og:site_name" content="Hellrun Noir">
 <meta property="og:url" content="https://bba3recordsdev.github.io/">
 <meta property="og:title" content="Hellrun Noir: el juego de móvil de BBA3RECORDS">
-<meta property="og:description" content="Gratis en Android y iPhone, y sin internet: salta, esquiva y corre por las paredes de un túnel de neón en 7 mundos. Duelos online 1 contra 1, torneo del mes y un camino de niveles.">
-<meta property="og:image" content="https://bba3recordsdev.github.io/img/caratula.jpg">
-<meta property="og:image:width" content="1000">
-<meta property="og:image:height" content="1032">
-<meta property="og:image:alt" content="El corredor de Hellrun Noir bajando por el túnel de neón">
+<meta property="og:description" content="Gratis en Android y iPhone, y sin internet: salta, esquiva y corre por las paredes de un túnel de neón en 9 mundos. Duelos online 1 contra 1, torneo del mes y un camino de niveles.">
+<meta property="og:image" content="https://bba3recordsdev.github.io/img/n_banner.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Los corredores de Hellrun Noir en un túnel de neón">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icono.jpg">
-<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="img/n_icono.jpg">
+<link rel="preload" href="fuentes/BarlowCondensed-BoldItalic.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=101">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +42,7 @@
   "name": "BBA3RECORDS",
   "alternateName": ["BBA3", "BBA3 Records", "BBA3REC"],
   "url": "https://bba3recordsdev.github.io/",
-  "logo": "https://bba3recordsdev.github.io/img/icono.jpg",
+  "logo": "https://bba3recordsdev.github.io/img/n_icono.jpg",
   "email": "borjaballeataalfonso@gmail.com",
   "sameAs": ["https://play.google.com/store/apps/developer?id=BBA3RECORDS", "https://apps.apple.com/app/id6829120269", "https://www.youtube.com/@BBA3REC", "https://github.com/BBA3RECORDSdev"]
   },
@@ -51,8 +52,8 @@
   "name": "Hellrun Noir",
   "alternateName": "Hellrun",
   "url": "https://bba3recordsdev.github.io/",
-  "image": "https://bba3recordsdev.github.io/img/caratula.jpg",
-  "description": "Juego de correr sin fin (endless runner) para Android y iPhone: salta, esquiva y corre por las paredes de un túnel de neón en 7 mundos. Gratis y sin internet, con duelos online 1 contra 1, torneo del mes, reto del día y un camino de niveles.",
+  "image": "https://bba3recordsdev.github.io/img/n_banner.jpg",
+  "description": "Juego de correr sin fin (endless runner) para Android y iPhone: salta, esquiva y corre por las paredes de un túnel de neón en 9 mundos. Gratis y sin internet, con duelos online 1 contra 1, torneo del mes, reto del día y un camino de niveles.",
   "genre": ["Endless runner", "Arcade", "Acción"],
   "gamePlatform": ["Android", "iOS"],
   "operatingSystem": "Android, iOS",
@@ -85,6 +86,7 @@
   <div class="tunnel"></div>
   <div class="hero-inner">
     <div>
+      <p class="aviso" id="aviso" hidden><span class="es">Gran actualización · 5 de enero</span><span class="en">Big update · January 5</span></p>
       <p class="label"><span class="es">BBA3RECORDS presenta</span><span class="en">BBA3RECORDS presents</span></p>
       <h1 class="logo" aria-label="Hellrun Noir"><b>Hellrun</b><i>Noir</i></h1>
       <p class="tagline">
@@ -102,7 +104,7 @@
       <p class="label small"><span class="es">Gratis para Android y iPhone · Correr sin fin · Sin internet · Duelos online</span><span class="en">Free for Android and iPhone · Endless runner · Plays offline · Online duels</span></p>
     </div>
     <div class="hero-art">
-      <img src="img/caratula.jpg" width="1000" height="1032" alt="El corredor de Hellrun Noir bajando por el túnel de neón">
+      <img src="img/n_portada.jpg" width="900" height="1267" alt="El corredor de Hellrun Noir y sus amigos en un túnel de neón">
     </div>
   </div>
 </section>
@@ -110,30 +112,46 @@
 <section class="block">
   <p class="label"><span class="es">Tráiler</span><span class="en">Trailer</span></p>
   <h2><span class="es">Míralo en marcha</span><span class="en">See it in motion</span></h2>
-  <a class="trailer es" href="https://www.youtube.com/watch?v=3CGnwUldty4" aria-label="Ver el tráiler de Hellrun Noir en YouTube">
-    <img src="img/trailer.jpg" width="960" height="540" alt="Tráiler de Hellrun Noir, juego de correr sin fin" loading="lazy">
+  <a class="trailer es" href="https://www.youtube.com/watch?v=QTRNDsLle1s" aria-label="Ver el tráiler de Hellrun Noir en YouTube">
+    <img src="img/n_trailer.jpg" width="1280" height="720" alt="Tráiler de Hellrun Noir, juego de correr sin fin" loading="lazy">
     <span class="play" aria-hidden="true"></span>
   </a>
-  <a class="trailer en" href="https://www.youtube.com/watch?v=8VWQgn6UTsE" aria-label="Watch the Hellrun Noir trailer on YouTube">
-    <img src="img/trailer.jpg" width="960" height="540" alt="Hellrun Noir endless runner trailer" loading="lazy">
+  <a class="trailer en" href="https://www.youtube.com/watch?v=Iyx8fvPLOlg" aria-label="Watch the Hellrun Noir trailer on YouTube">
+    <img src="img/n_trailer.jpg" width="1280" height="720" alt="Hellrun Noir endless runner trailer" loading="lazy">
     <span class="play" aria-hidden="true"></span>
   </a>
 </section>
 
+<section class="block" id="actualizacion">
+  <p class="label"><span class="es">Lo nuevo</span><span class="en">What&#39;s new</span></p>
+  <h2><span class="es">La gran actualización</span><span class="en">The big update</span></h2>
+  <p class="intro" id="fecha" hidden><span class="es">Llega el 5 de enero a Google Play y al App Store. Descarga el juego ya y ese día actualízalo.</span><span class="en">Coming on January 5 to Google Play and the App Store. Get the game now and update it that day.</span></p>
+  <img class="ancha" src="img/n_grupo.jpg" width="1600" height="800" alt="Los corredores de Hellrun Noir con skate, alas y la piñata" loading="lazy">
+  <ul class="nuevo">
+    <li><span class="es">Mundos nuevos: las cloacas, la mina y un túnel de cristal sobre la ciudad. Los demás, renovados.</span><span class="en">New worlds: the sewers, the mine and a glass tunnel above the city. The rest have been rebuilt.</span></li>
+    <li><span class="es">Alas para saltar en el aire y una piñata que rompe obstáculos.</span><span class="en">Wings to jump in mid-air and a piñata that smashes obstacles.</span></li>
+    <li><span class="es">Duelos online codo con codo, y cada rango con su propio mapa.</span><span class="en">Online duels side by side, and every rank with its own map.</span></li>
+    <li><span class="es">Mi parque con piezas de todos los mapas.</span><span class="en">My park with pieces from every map.</span></li>
+    <li><span class="es">Busca a tus amigos por su nombre y mira su perfil.</span><span class="en">Find your friends by name and see their profile.</span></li>
+    <li><span class="es">Menús, música, tutorial y celebraciones nuevos.</span><span class="en">New menus, music, tutorial and celebrations.</span></li>
+  </ul>
+</section>
+
 <section class="block">
-  <p class="label"><span class="es">Del Noir al Infierno</span><span class="en">From Noir to Inferno</span></p>
-  <h2><span class="es">Siete mundos</span><span class="en">Seven worlds</span></h2>
+  <p class="label"><span class="es">Cada vez más abajo</span><span class="en">Deeper and deeper</span></p>
+  <h2><span class="es">Nueve mundos</span><span class="en">Nine worlds</span></h2>
   <p class="intro">
-    <span class="es">Noir, Arcoíris, Taller, Metro, Catacumbas, Forja e Infierno. Cada mundo tiene su color, su música y su propio obstáculo: trenes, prensas, géiseres, rodillos de calaveras y mucho más.</span>
-    <span class="en">Noir, Rainbow, Workshop, Subway, Catacombs, Forge and Inferno. Every world has its own colour, its own music and its own obstacle: trains, presses, geysers, skull rollers and more.</span>
+    <span class="es">Del Noir y el Arcoíris a los mundos de bajo tierra. Cada uno tiene su aspecto y sus obstáculos: trenes que vienen de frente, vagonetas, prensas, géiseres, apagones y mucho más. Y al final, La Salida: un túnel de cristal sobre la ciudad.</span><span class="en">From Noir and Rainbow to the worlds below ground. Each one has its own look and its own obstacles: oncoming trains, mine carts, presses, geysers, blackouts and more. And at the end, The Exit: a glass tunnel above the city.</span>
   </p>
   <div class="shots">
-    <figure><img src="img/c3_arcoiris.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Arcoíris" loading="lazy"><figcaption class="label"><span class="es">Arcoíris</span><span class="en">Rainbow</span></figcaption></figure>
-    <figure><img src="img/c4_taller.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Taller" loading="lazy"><figcaption class="label"><span class="es">Taller</span><span class="en">Workshop</span></figcaption></figure>
-    <figure><img src="img/c6_metro.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Metro, con trenes de frente" loading="lazy"><figcaption class="label"><span class="es">Metro</span><span class="en">Subway</span></figcaption></figure>
-    <figure><img src="img/c7_catacumbas.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Catacumbas" loading="lazy"><figcaption class="label"><span class="es">Catacumbas</span><span class="en">Catacombs</span></figcaption></figure>
-    <figure><img src="img/c8_forja.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Forja" loading="lazy"><figcaption class="label"><span class="es">Forja</span><span class="en">Forge</span></figcaption></figure>
-    <figure><img src="img/c8_infierno.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Infierno" loading="lazy"><figcaption class="label"><span class="es">Infierno</span><span class="en">Inferno</span></figcaption></figure>
+    <figure><img src="img/n_noir.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Noir" loading="lazy"><figcaption class="label"><span class="es">Noir</span><span class="en">Noir</span></figcaption></figure>
+    <figure><img src="img/n_arcoiris.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Arcoíris" loading="lazy"><figcaption class="label"><span class="es">Arcoíris</span><span class="en">Rainbow</span></figcaption></figure>
+    <figure><img src="img/n_taller.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Taller" loading="lazy"><figcaption class="label"><span class="es">Taller</span><span class="en">Workshop</span></figcaption></figure>
+    <figure><img src="img/n_metro.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Metro" loading="lazy"><figcaption class="label"><span class="es">Metro</span><span class="en">Subway</span></figcaption></figure>
+    <figure><img src="img/n_cloacas.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Cloacas" loading="lazy"><figcaption class="label"><span class="es">Cloacas</span><span class="en">Sewers</span></figcaption></figure>
+    <figure><img src="img/n_mina.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Mina" loading="lazy"><figcaption class="label"><span class="es">Mina</span><span class="en">Mine</span></figcaption></figure>
+    <figure><img src="img/n_forja.jpg" width="540" height="960" alt="Hellrun Noir: el mundo Forja" loading="lazy"><figcaption class="label"><span class="es">Forja</span><span class="en">Forge</span></figcaption></figure>
+    <figure><img src="img/n_salida.jpg" width="540" height="960" alt="Hellrun Noir: La Salida, sobre la ciudad" loading="lazy"><figcaption class="label"><span class="es">La Salida</span><span class="en">The Exit</span></figcaption></figure>
   </div>
 </section>
 
@@ -147,11 +165,11 @@
     </div>
     <div class="card wide">
       <h3><span class="es">Torneo del mes</span><span class="en">Monthly tournament</span></h3>
-      <p><span class="es">Cada mes, una carrera infinita nueva en un mundo distinto, la misma para todos. El que llegue más lejos se corona EL MEJOR DEL MES y se lleva la camiseta THE BEST y unas botas de campeón rojas que solo tienen los ganadores.</span><span class="en">Every month, a new endless run in a different world, the same for everyone. Whoever goes furthest is crowned BEST OF THE MONTH and gets the THE BEST shirt and red champion boots that only winners have.</span></p>
+      <p><span class="es">Cada mes, una carrera infinita nueva en un mundo distinto, la misma para todos. El que llegue más lejos se lleva el título de campeón del mes y unas botas que solo tienen los ganadores.</span><span class="en">Every month, a new endless run in a different world, the same for everyone. Whoever goes furthest takes the title of champion of the month and a pair of boots that only winners have.</span></p>
     </div>
     <div class="card wide">
       <h3><span class="es">Duelos online 1 contra 1</span><span class="en">Online 1v1 duels</span></h3>
-      <p><span class="es">Busca partida y corre contra otro jugador en el mismo túnel, a la vez: gana quien aguanta más sin estamparse. Lánzale un muro, una bomba, tinta o los controles al revés, reta a tus amigos con su código y sube de Bronce a Leyenda Estelar. Juegan juntos los de Android y los de iPhone.</span><span class="en">Find a match and race another player in the same tunnel, at the same time: whoever lasts longer without crashing wins. Throw a wall, a bomb, ink or inverted controls at them, challenge your friends with their code and climb from Bronze to Stellar Legend. Android and iPhone players play together.</span></p>
+      <p><span class="es">Corre codo con codo contra otro jugador, en el mismo túnel y a la vez: gana quien aguanta más. Lánzale un muro, tinta o un plátano, busca a tus amigos por su nombre para retarlos y sube de Bronce a Leyenda Estelar. Juegan juntos los de Android y los de iPhone.</span><span class="en">Race side by side against another player, in the same tunnel and at the same time: whoever lasts longer wins. Throw a wall, ink or a banana at them, find your friends by name to challenge them and climb from Bronze to Stellar Legend. Android and iPhone players play together.</span></p>
     </div>
     <div class="card">
       <h3><span class="es">Un camino de niveles</span><span class="en">A path of levels</span></h3>
@@ -159,7 +177,7 @@
     </div>
     <div class="card">
       <h3><span class="es">Carrera libre</span><span class="en">Free run</span></h3>
-      <p><span class="es">Los siete mundos sin parar y clasificaciones de la semana, por puntos y por metros. Los tres primeros de cada semana ganan monedas.</span><span class="en">All seven worlds without stopping, and weekly leaderboards by points and by metres. The week's top three win coins.</span></p>
+      <p><span class="es">Todos los mundos sin parar y clasificaciones de la semana, por puntos y por metros. Los tres primeros de cada semana ganan monedas.</span><span class="en">Every world without stopping, and weekly leaderboards by points and by metres. The week's top three win coins.</span></p>
     </div>
     <div class="card">
       <h3><span class="es">Reto del día</span><span class="en">Daily challenge</span></h3>
@@ -171,7 +189,7 @@
     </div>
     <div class="card">
       <h3><span class="es">Mi parque</span><span class="en">My park</span></h3>
-      <p><span class="es">Construye tus propios circuitos pieza a pieza, juégalos y prueba los parques de otros jugadores.</span><span class="en">Build your own tracks piece by piece, play them, and try other players' parks.</span></p>
+      <p><span class="es">Construye tus pistas pieza a pieza, con obstáculos de todos los mapas, juégalas y prueba los parques de otros jugadores.</span><span class="en">Build your own tracks piece by piece, with obstacles from every map, play them, and try other players' parks.</span></p>
     </div>
     <div class="card">
       <h3><span class="es">Misiones y logros</span><span class="en">Missions and achievements</span></h3>
@@ -184,8 +202,8 @@
   <p class="label"><span class="es">Ropa, pieles y colores</span><span class="en">Clothes, skins and colours</span></p>
   <h2><span class="es">Tu corredor</span><span class="en">Your runner</span></h2>
   <div class="runner">
-    <img src="img/c1_sala.jpg" width="540" height="960" alt="La sala de Hellrun Noir con el corredor" loading="lazy">
-    <img src="img/c5_atuendo.jpg" width="540" height="960" alt="El armario de Hellrun Noir para personalizar al corredor" loading="lazy">
+    <img src="img/n_sala.jpg" width="540" height="960" alt="La sala de Hellrun Noir con el corredor" loading="lazy">
+    <img src="img/n_armario.jpg" width="540" height="960" alt="El armario de Hellrun Noir para personalizar al corredor" loading="lazy">
     <div class="text">
       <p><span class="es">Gana monedas para mejoras y pieles, y desbloquea ropa y colores con los niveles, los logros y las estrellas.</span><span class="en">Earn coins for upgrades and skins, and unlock clothes and colours through levels, achievements and stars.</span></p>
       <ul class="dash">
@@ -242,6 +260,11 @@
     apply(start);
     btns.es.addEventListener('click', function () { apply('es'); });
     btns.en.addEventListener('click', function () { apply('en'); });
+  })();
+  // 29-12-2026: el aviso de la actualización (con su fecha) solo se ve hasta el 4 de enero de 2027; después
+  // desaparece solo y queda "La gran actualización" sin fecha. Si se retrasa, cambiar aquí y en los dos textos.
+  (function () {
+    if (new Date() < new Date(2027, 0, 5)) ['aviso', 'fecha'].forEach(function (i) { document.getElementById(i).hidden = false; });
   })();
   // 02-12-2026: la tarjeta del TORNEO DE NAVIDAD solo se ve del 1 de diciembre al 1 de enero (hora del
   // dispositivo de quien mira); el 2 de enero a las 00:00 desaparece sola. Vale para todos los años.

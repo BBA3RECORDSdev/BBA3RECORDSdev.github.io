@@ -379,3 +379,38 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: 0.88em; }
 .card.wide.navidad { border-color: #2fa84f; background: linear-gradient(135deg, rgba(47,168,79,0.14), rgba(200,30,40,0.10)), var(--panel); }
 .card.wide.navidad h3 { color: #7ee08f; }
 
+
+/* 29-12-2026: el estilo del juego nuevo: su letra (Barlow Condensed, OFL, servida desde aqui), botones con la
+   esquina cortada, el principal en rojo, y el logo en una linea */
+@font-face { font-family: "Hellrun"; src: url("fuentes/BarlowCondensed-BoldItalic.woff") format("woff"); font-weight: 700; font-style: italic; font-display: swap; }
+:root { --titulo: "Hellrun", "Arial Narrow", Arial, sans-serif; --corte: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px); }
+.logo { font-family: var(--titulo); font-style: italic; white-space: nowrap; }
+.logo b, .logo i { display: inline; font-style: italic; letter-spacing: 0.01em; }
+.logo i { margin-left: 0.22em; padding: 0; border: 0; }
+.bar .logo { font-size: 1.55rem; }
+.hero .logo { font-size: clamp(3rem, 8.4vw, 5.6rem); }
+.cta-end .logo { font-size: clamp(2.2rem, 6vw, 3.2rem); }
+section.block h2 { font: italic 700 clamp(2rem, 5vw, 2.9rem)/1.05 var(--titulo); letter-spacing: 0.01em; margin: 6px 0 14px; }
+.card h3 { font: italic 700 1.5rem/1.15 var(--titulo); letter-spacing: 0.01em; }
+.btn { font: italic 700 1.35rem/1.1 var(--titulo); letter-spacing: 0.02em; padding: 17px 28px; border: 0; clip-path: var(--corte); }
+.btn.main { background: linear-gradient(180deg, #ff3b46, #e01526); color: #fff; }
+.btn.main:hover { background: #ff5660; color: #fff; }
+.langs button { font: italic 700 1rem/1 var(--titulo); letter-spacing: 0.04em; border: 0; background: var(--panel-2); clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px); }
+.langs button[aria-pressed="true"] { background: var(--red); color: #fff; }
+.label { letter-spacing: 0.12em; }
+.card { border: 0; background: var(--panel-2); clip-path: var(--corte); }
+.card.wide { box-shadow: inset 4px 0 0 var(--gold); }
+.card.wide.navidad { box-shadow: inset 4px 0 0 #2fa84f; }
+.shots img, .runner img, .trailer, .hero-art img, .ancha { border: 0; clip-path: var(--corte); }
+.trailer .play { top: 50%; background: rgba(224, 21, 38, 0.92); border-color: transparent; }
+.trailer:hover .play { border-color: #fff; }
+.trailer:hover .play::after { border-left-color: #fff; }
+.hero-art img { object-position: 50% 18%; } .shots img, .runner img { height: auto; }
+.shots figure { width: max(170px, calc((100% - 70px) / 6)); }
+.aviso { display: inline-block; margin: 0 0 18px; padding: 8px 18px; font: italic 700 1.2rem/1.2 var(--titulo); background: var(--gold); color: #14120a; clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
+.aviso[hidden] { display: none; }
+.ancha { width: 100%; height: auto; }
+#fecha { color: var(--gold); }
+ul.nuevo { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+ul.nuevo li { padding: 13px 0; border-bottom: 1px solid var(--rule); color: var(--soft); }
+@media (max-width: 760px) { ul.nuevo { grid-template-columns: minmax(0, 1fr); } .hero-art img { aspect-ratio: 4 / 5; } .doc-hero { height: 130px; } }
