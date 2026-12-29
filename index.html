@@ -86,7 +86,7 @@
   <div class="tunnel"></div>
   <div class="hero-inner">
     <div>
-      <p class="aviso" id="aviso" hidden><span class="es">Gran actualización · 5 de enero</span><span class="en">Big update · January 5</span></p>
+      <p class="aviso" id="aviso" hidden><span class="es">Nueva gran actualización</span><span class="en">New big update</span></p>
       <p class="label"><span class="es">BBA3RECORDS presenta</span><span class="en">BBA3RECORDS presents</span></p>
       <h1 class="logo" aria-label="Hellrun Noir"><b>Hellrun</b><i>Noir</i></h1>
       <p class="tagline">
@@ -125,7 +125,7 @@
 <section class="block" id="actualizacion">
   <p class="label"><span class="es">Lo nuevo</span><span class="en">What&#39;s new</span></p>
   <h2><span class="es">La gran actualización</span><span class="en">The big update</span></h2>
-  <p class="intro" id="fecha" hidden><span class="es">Llega el 5 de enero a Google Play y al App Store. Descarga el juego ya y ese día actualízalo.</span><span class="en">Coming on January 5 to Google Play and the App Store. Get the game now and update it that day.</span></p>
+  <p class="intro" id="fecha" hidden><span class="es">Está llegando estos días a Google Play y al App Store. Si aún no te sale, aparecerá muy pronto.</span><span class="en">Rolling out these days on Google Play and the App Store. If you can&#39;t see it yet, it will be there very soon.</span></p>
   <img class="ancha" src="img/n_grupo.jpg" width="1600" height="800" alt="Los corredores de Hellrun Noir con skate, alas y la piñata" loading="lazy">
   <ul class="nuevo">
     <li><span class="es">Mundos nuevos: las cloacas, la mina y un túnel de cristal sobre la ciudad. Los demás, renovados.</span><span class="en">New worlds: the sewers, the mine and a glass tunnel above the city. The rest have been rebuilt.</span></li>
@@ -263,10 +263,10 @@
     btns.es.addEventListener('click', function () { apply('es'); });
     btns.en.addEventListener('click', function () { apply('en'); });
   })();
-  // 29-12-2026: el aviso de la actualización (con su fecha) solo se ve hasta el 4 de enero de 2027; después
-  // desaparece solo y queda "La gran actualización" sin fecha. Si se retrasa, cambiar aquí y en los dos textos.
+  // 29-12-2026: el aviso de la actualización (sin fecha: sale en cada tienda al aprobarse) se quita solo el
+  // 15 de enero de 2027; la sección "La gran actualización" se queda.
   (function () {
-    if (new Date() < new Date(2027, 0, 5)) ['aviso', 'fecha'].forEach(function (i) { document.getElementById(i).hidden = false; });
+    if (new Date() < new Date(2027, 0, 15)) ['aviso', 'fecha'].forEach(function (i) { document.getElementById(i).hidden = false; });
   })();
   // 02-12-2026: la tarjeta del TORNEO DE NAVIDAD solo se ve del 1 de diciembre al 1 de enero (hora del
   // dispositivo de quien mira); el 2 de enero a las 00:00 desaparece sola. Vale para todos los años.
